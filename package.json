@@ -1,0 +1,45 @@
+{
+  "name": "shadow-cow-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency Shadow CoW (NTFS Junction / Symlink + Copy-on-Write) file isolation MCP server",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lat1N549/shadow-cow-mcp.git"
+  },
+  "homepage": "https://github.com/lat1N549/shadow-cow-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/lat1N549/shadow-cow-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "sandbox",
+    "copy-on-write",
+    "cow",
+    "ntfs-junction",
+    "symlink",
+    "ai-agent"
+  ],
+  "bin": {
+    "shadow-cow-mcp": "./src/server.mjs"
+  },
+  "exports": {
+    ".": "./src/sandbox-core.mjs",
+    "./server": "./src/server.mjs"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./src/server.mjs",
+    "test": "node --test ./test/server.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
