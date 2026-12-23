@@ -1,6 +1,6 @@
 {
   "name": "shadow-cow-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency Shadow CoW (NTFS Junction / Symlink + Copy-on-Write) file isolation MCP server",
   "license": "MIT",
   "type": "module",
