@@ -36,17 +36,14 @@
 复制以下提示词发给你的 AI 编程助手（如 Antigravity、Claude Code、Cursor、Windsurf、Cline 等），让它自动完成安装与 MCP 配置：
 
 ```text
-请帮我安装并配置 `shadow-cow-mcp`（项目地址：https://github.com/lat1N549/shadow-cow-mcp ）到当前开发环境：
+请帮我安装并配置 `shadow-cow-mcp`（npm 包名：`shadow-cow-mcp`，仓库地址：https://github.com/lat1N549/shadow-cow-mcp ）到当前开发环境：
 
-1. 检查本机 Node.js 版本（要求 >= 20）。
-2. 安装或获取 `shadow-cow-mcp`：
-   - 若已发布到 npm，可直接使用 `npx -y shadow-cow-mcp`；
-   - 否则请将仓库 `https://github.com/lat1N549/shadow-cow-mcp.git` 克隆到本机合适目录（例如 `~/.mcp/shadow-cow-mcp`）。
-3. 将 `shadow-cow` 配置为 stdio 类型的 MCP Server：
-   - npm 方式：`npx -y shadow-cow-mcp --repo <当前工作区绝对路径>`；
-   - 本地源码方式：`node <shadow-cow-mcp 绝对路径>/src/server.mjs --repo <当前工作区绝对路径>`。
-4. 将配置写入当前工具对应的 MCP 配置文件（如 `.mcp.json` 或客户端的 MCP 设置文件），注意保留已有其他 MCP 配置不要覆盖。
-5. 配置完成后，调用 `sandbox_list` 验证连接是否正常，并告诉我配置路径与验证结果。
+1. 检查本机 Node.js 版本（要求 >= 20）以及 `npx` 是否可用。
+2. 将 `shadow-cow` 配置为 stdio 类型的 MCP Server，直接使用 npm 官方包启动：
+   - command: `npx`
+   - args: `["-y", "shadow-cow-mcp", "--repo", "<当前工作区绝对路径>"]`
+3. 将配置写入当前工具对应的 MCP 配置文件（如 `.mcp.json` 或客户端的 MCP 设置文件），注意保留已有其他 MCP 配置不要覆盖。
+4. 配置完成后，调用 `sandbox_list` 验证连接是否正常，并告诉我配置路径与验证结果。
 ```
 
 ### 本地源码接入（`.mcp.json`）
@@ -67,7 +64,7 @@
 }
 ```
 
-### 通过 `npx` 接入（发布到 npm 后）
+### 通过 `npx` 接入（推荐）
 
 ```json
 {

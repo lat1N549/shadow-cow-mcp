@@ -36,17 +36,14 @@ A zero-dependency Model Context Protocol (MCP) server for isolated file editing 
 Copy and paste the following prompt into your AI coding assistant (Antigravity, Claude Code, Cursor, Windsurf, Cline, etc.) to install and configure this MCP automatically:
 
 ```text
-Please install and configure `shadow-cow-mcp` (repository: https://github.com/lat1N549/shadow-cow-mcp) for my current workspace:
+Please install and configure `shadow-cow-mcp` (npm package: `shadow-cow-mcp`, repo: https://github.com/lat1N549/shadow-cow-mcp) for my current workspace:
 
-1. Verify that Node.js >= 20 is available on this machine.
-2. Acquire `shadow-cow-mcp`:
-   - If published on npm, use `npx -y shadow-cow-mcp`;
-   - Otherwise, clone `https://github.com/lat1N549/shadow-cow-mcp.git` to a local directory (e.g. `~/.mcp/shadow-cow-mcp`).
-3. Configure `shadow-cow` as a `stdio` MCP server:
-   - npm: `npx -y shadow-cow-mcp --repo <absolute-path-to-current-workspace>`;
-   - local source: `node <absolute-path-to-shadow-cow-mcp>/src/server.mjs --repo <absolute-path-to-current-workspace>`.
-4. Merge this entry into the appropriate MCP config file for this client (e.g., `.mcp.json` or the client's MCP settings) without overwriting existing servers.
-5. Once configured, call `sandbox_list` to verify the server is connected, and report the config path and verification result.
+1. Verify that Node.js >= 20 and `npx` are available on this machine.
+2. Configure `shadow-cow` as a `stdio` MCP server using the npm package:
+   - command: `npx`
+   - args: `["-y", "shadow-cow-mcp", "--repo", "<absolute-path-to-current-workspace>"]`
+3. Merge this entry into the appropriate MCP config file for this client (e.g., `.mcp.json` or the client's MCP settings) without overwriting existing servers.
+4. Once configured, call `sandbox_list` to verify the server is connected, and report the config path and verification result.
 ```
 
 ### Local source (`.mcp.json`)
@@ -67,7 +64,7 @@ Please install and configure `shadow-cow-mcp` (repository: https://github.com/la
 }
 ```
 
-### Via `npx` (once published to npm)
+### Via `npx` (Recommended)
 
 ```json
 {
